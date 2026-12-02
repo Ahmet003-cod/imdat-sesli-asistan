@@ -11,6 +11,7 @@
 [![Vosk Offline](https://img.shields.io/badge/STT-Vosk%20Türkçe%20Offline-008055?style=for-the-badge)](https://alphacephei.com/vosk/models)
 [![Silero VAD](https://img.shields.io/badge/VAD-Silero%20ONNX-6E40C9?style=for-the-badge)](https://github.com/snakers4/silero-vad)
 [![TensorFlow](https://img.shields.io/badge/NLP-Hibrit%20Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -250,3 +251,10 @@ Tüm modüllerin (Türkçe normalizasyon, hibrit niyet skorlama, SOS kara kutu k
 ```powershell
 .\files\venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
+
+---
+
+## 📄 Lisans
+
+Bu proje **MIT Lisansı** altında lisanslanmıştır — ayrıntılar için [LICENSE](LICENSE) dosyasına bakabilirsiniz.  
+**Copyright (c) 2026 Ahmet Gün**
