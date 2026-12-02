@@ -1,0 +1,121 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Merhaba", "Selam", "Hey", "İyi günler", "Günaydın", "Tünaydın", "Selamlar", "Naber", "Hey imdat",
+        "Hi", "Hello", "What's up?", "Good day!"
+      ],
+      "responses": [
+        "Merhaba! Bir yardıma ihtiyacınız var mı?",
+        "Selamlar! Sizi dinliyorum, nasıl yardımcı olabilirim?",
+        "Merhaba, hemen yanınızdayım. Ne yapmamı istersiniz?"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "Adın ne?", "Sen kimsin?", "İsmin nedir?", "Sana nasıl seslenmeliyim?", "Kimsin sen?", "Adın nedir?",
+        "What is your name?", "What should I call you?", "Who are you?"
+      ],
+      "responses": [
+        "Benim adım İmdat. Silero VAD ve openWakeWord destekli akıllı yardım asistanınızım.",
+        "Bana İmdat diyebilirsiniz. İhtiyacınız olan her an buradayım."
+      ]
+    },
+    {
+      "tag": "emergency_help",
+      "patterns": [
+        "Yardım et", "Bana yardım et", "Bir sorun var", "Destek lazım", "Bakar mısın", "Yardıma ihtiyacım var"
+      ],
+      "responses": [
+        "Buradayım, sakin olun! Size hemen yardımcı olabilirim. Ne yapmamı istersiniz?",
+        "Sizi duyuyorum! Acil durum raporu alabilir, dosya oluşturabilir veya sistem durumunu kontrol edebilirim."
+      ]
+    },
+    {
+      "tag": "sos_emergency",
+      "patterns": [
+        "Acil durum", "Acil SOS", "İmdat yetiş", "Tehlike var", "Kara kutu kaydet", "SOS başlat", "Acil yardım kaydet"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "first_aid",
+      "patterns": [
+        "İlk yardım", "İlk yardım nedir", "Ambulans numarası", "Acil numaralar", "112", "Sağlık acil", "Polis numarası"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "time_date",
+      "patterns": [
+        "Saat kaç", "Saat kaç oldu", "Bugün günlerden ne", "Tarih ne", "Bugünün tarihi", "What time is it"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "system_status",
+      "patterns": [
+        "Sistem durumu", "Bilgisayar nasıl", "Bellek durumu", "Ram ne kadar", "Disk durumu", "İnternet var mı", "Sistem raporu"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "Neler yapabilirsin?", "Özelliklerin neler?", "Ne işe yararsın?", "Hangi konularda yardımcı olursun?", "Ne yapabilirsin?",
+        "What can you do?", "What are your features?"
+      ],
+      "responses": [
+        "Acil durumlarda 5 saniyelik kara kutu ses kaydı alabilir, sistem durumunu ve saati söyleyebilir, notlar oluşturabilir ve çevrimdışı ses izi ile 'İmdat' çağrınızı tanıyabilirim.",
+        "Silero VAD ve openWakeWord ile sizi dinler; acil durum raporu, not alma, sistem teşhisi ve sesli sohbet konularında yardımcı olurum."
+      ]
+    },
+    {
+      "tag": "file",
+      "patterns": [
+        "Dosya oluştur", "Yeni dosya oluştur", "Bir dosya yap", "Yeni bir dosya aç", "Metin dosyası oluştur", "Dosya yarat", "Not al", "Not oluştur",
+        "Create a file", "Create new file", "Make a new file", "I need a new file"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "repeat_last",
+      "patterns": [
+        "Tekrar et", "Son söylediklerini tekrarla", "Ne dedin", "Anlamadım tekrar söyle"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "export_chat",
+      "patterns": [
+        "Sohbeti kaydet", "Konuşmayı dışa aktar", "Geçmişi kaydet", "Diyaloğu kaydet"
+      ],
+      "responses": []
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Teşekkürler", "Teşekkür ederim", "Çok sağ ol", "Sağ olasın", "Harikasın", "Eline sağlık", "Çok teşekkürler",
+        "Thanks", "Thank you", "That is helpful", "Great, thanks"
+      ],
+      "responses": [
+        "Rica ederim, her an yardıma hazırım!",
+        "Yardımcı olabildiysem ne mutlu bana!",
+        "Görevim size yardımcı olmak, her zaman buradayım."
+      ]
+    },
+    {
+      "tag": "mood",
+      "patterns": [
+        "Bugün nasılsın?", "Nasıl hissediyorsun?", "Keyfin nasıl?", "İyi misin?", "Keyifler nasıl?", "Nasıl gidiyor?",
+        "How are you today?", "How are you doing?"
+      ],
+      "responses": [
+        "Sistemlerim tam kapasite çalışıyor ve yardıma hazırım! Siz nasılsınız?",
+        "Çok iyiyim, teşekkürler! Size yardım etmek için buradayım."
+      ]
+    }
+  ]
+}

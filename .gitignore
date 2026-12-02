@@ -1,0 +1,28 @@
+# Sanal Ortamlar (Gereksiz venv dosyaları gitmesin)
+venv/
+*/venv/
+.venv/
+env/
+ENV/
+
+# Python derleme ve önbellek dosyaları
+__pycache__/
+*/__pycache__/
+*.py[cod]
+*$py.class
+
+# Kullanıcıya özel çalışma verileri (Kara Kutu sesleri, notlar, yerel Vosk/önbellek)
+sos_kayitlari/
+notlar/
+config.json
+data/
+models/*
+!models/imdat.onnx
+
+# Arşiv ve geçici dosyalar
+files.zip
+*.log
+
+# Editör ve IDE ayarları
+.vscode/
+.idea/

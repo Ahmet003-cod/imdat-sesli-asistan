@@ -1,0 +1,16 @@
+neuralintents
+SpeechRecognition
+pyttsx3
+PyAudio
+tensorflow
+nltk
+openwakeword
+onnxruntime
+onnx
+vosk
+edge-tts
+miniaudio
+scikit-learn
+scipy
+numpy
+requests
